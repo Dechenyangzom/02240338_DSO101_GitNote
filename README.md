@@ -17,7 +17,7 @@ These technologies play a significant role in improving software development by 
 Learning Docker through KodeKloud
 During the KodeKloud exercises, we gained practical knowledge of Docker and its core functionalities.
 
-![Docker commands screenshot](DSO101/Screenshot 2026-03-24 143854.png)
+<img src= "DSO101/Screenshot 2026-03-24 143854.png">
 
 The main commands and operations covered included:
 •	Downloading Docker images from repositories
@@ -27,7 +27,7 @@ The main commands and operations covered included:
 •	Removing containers and images
 •	Launching new containers
 
-![Docker container session](DSO101/Screenshot 2026-03-24 144632.png)
+<img src="DSO101/Screenshot 2026-03-24 144632.png">
 
 Important Docker Concepts
 Several key Docker concepts were introduced:
@@ -67,7 +67,7 @@ Important points learned:
 •	Flask can be installed using:
 •	python3 -m pip install flask
 
-![Flask server output](DSO101/Screenshot 2026-04-03 104649.png)
+<img src="DSO101/Screenshot 2026-04-03 104649.png">
 
 •	The -m option instructs Python to execute the pip module directly.
 
@@ -105,7 +105,7 @@ Research findings included:
 •	Automatic redeployment occurs whenever new code changes are pushed.
 •	Deployment management becomes simpler and more efficient through automation.
 
-![Docker Desktop deployment](DSO101/Screenshot 2026-04-24 131620.png)
+<img src="DSO101/Screenshot 2026-04-24 131620.png">
 
 2. Continuous Integration and Continuous Deployment Using GitHub Actions
 GitHub Actions provides automation capabilities that support CI/CD workflows.
@@ -125,7 +125,7 @@ The research covered:
 •	Creation of deployment pipelines that manage testing and release processes.
 •	Reduction of repetitive manual tasks while improving delivery consistency.
 
-![Jenkins startup log](DSO101/Screenshot 2026-04-07 150714.png)
+<img src="DSO101/Screenshot 2026-04-07 150714.png">
 
 4. Comparing Docker Containers and Virtual Machines
 Docker Containers
