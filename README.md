@@ -17,7 +17,7 @@ These technologies play a significant role in improving software development by 
 Learning Docker through KodeKloud
 During the KodeKloud exercises, we gained practical knowledge of Docker and its core functionalities.
 
-<img src= "DSO101/Screenshot 2026-03-24 143854.png">
+<img src= "DSO101/Screenshot 2026-04-28 162755.png">
 
 The main commands and operations covered included:
 •	Downloading Docker images from repositories
@@ -27,7 +27,10 @@ The main commands and operations covered included:
 •	Removing containers and images
 •	Launching new containers
 
-<img src="DSO101/Screenshot 2026-03-24 144632.png">
+<img src="DSO101/Screenshot 2026-04-28 162221.png">
+<img src="DSO101/Screenshot 2026-03-27 105430.png">
+<img src="DSO101/Screenshot 2026-03-27 105415.png">
+<img src="DSO101/Screenshot 2026-03-27 111309.png">
 
 Important Docker Concepts
 Several key Docker concepts were introduced:
@@ -67,7 +70,6 @@ Important points learned:
 •	Flask can be installed using:
 •	python3 -m pip install flask
 
-<img src="DSO101/Screenshot 2026-04-03 104649.png">
 
 •	The -m option instructs Python to execute the pip module directly.
 
